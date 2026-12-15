@@ -1,0 +1,10 @@
+rule compare:
+    input:
+        "scripts/compare.py",
+        "data/2022_ParkScoreRank.csv",
+        "data/places.csv"
+    output:
+        "results/city_matches.csv",
+        "results/associations.csv"
+    shell:
+        "python scripts/compare.py"
